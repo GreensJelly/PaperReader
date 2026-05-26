@@ -1,0 +1,22 @@
+<Window x:Class="PaperReaderPet.Windows.DownloadWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="下载 WebView2"
+        Width="350" Height="150"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#0F172A">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="正在下载 WebView2 运行时..." 
+                       Foreground="White" FontSize="14" 
+                       HorizontalAlignment="Center" Margin="0,0,0,15"/>
+            <ProgressBar IsIndeterminate="True" Width="280" Height="6" 
+                         Background="#334155" BorderThickness="0">
+                <ProgressBar.Foreground>
+                    <SolidColorBrush Color="#6366F1"/>
+                </ProgressBar.Foreground>
+            </ProgressBar>
+        </StackPanel>
+    </Grid>
+</Window>
